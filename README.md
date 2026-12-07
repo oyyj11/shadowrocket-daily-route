@@ -1,5 +1,7 @@
 # 轻舟分流 · DailyRoute v1.6.1
 
+新增独立入口：[Johnshall 懒人配置 · Meta / OpenAI / Gemini 美国版](Lazy-Meta-AI-US-Guide.md)。使用 `Lazy-Meta-AI-US.conf`，不替换下面的 DailyRoute 两个版本。
+
 **已识别的国内服务直连，明确的海外服务走代理，未匹配请求先按大陆 IP 直连，其余走代理。** Muse 和 ChatGPT 各用一个美国节点组，OKX 使用台湾节点组。Shadowrocket 可以从固定地址更新主配置和规则集。
 
 ## 固定配置入口
